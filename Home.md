@@ -1,4 +1,4 @@
-Saturday Meeting -- Topics and Agreements:
+Saturday 20th 11:00am Meeting -- Topics and Agreements:
 Used languages: 
 - Front End: HTML, CSS
 - Middle: Java Script and React
