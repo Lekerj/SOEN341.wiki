@@ -12,3 +12,11 @@ Saving Username // Password -- When logging in, if there is a username and passw
 
 ------------------------------------------- 
 
+Tasks for fun: 
+- Google Maps iframes that include the location of the events
+-  Ticket Comparing Feature that could compare the price of different types of tickets. What are all the benefits with each ticket and what 
+as a student you could get when purchasing a ticket. 
+ 
+ 
+
+-----------------------------------------------------------
